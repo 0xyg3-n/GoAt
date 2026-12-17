@@ -1,7 +1,7 @@
 # GOAT AVIATOR
 
 <div align="center">
-  <img src="./static/aviator-demo.svg" alt="Animated Aviator game GUI from aviator_2.html" width="800">
+  <img src="./static/aviator-demo.gif" alt="AVIATOR gameplay recorded from aviator_2.html" width="720">
 
   **A real-time crash game experience built with Flask, Socket.IO, Redis, and SQLAlchemy.**
 
